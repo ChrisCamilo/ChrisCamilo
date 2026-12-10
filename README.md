@@ -8,7 +8,7 @@
 
 Hi, I'm Christian 👋
 
-I'm a QA engineer who builds the tooling. I spent nearly five years testing web, API and mobile products, and before that I was a full-stack developer, so I read the code before I trust the screen. I live in Rio Claro, Brazil, and I'm open to remote QA Automation / SDET roles.
+I'm a QA engineer who builds the tooling. I spent nearly five years testing web, API and mobile products, and before that I was a full-stack developer, so I read the code before I trust the screen. I live in Brazil, and I'm open to remote QA Automation / SDET roles.
 
 ## What I'm building right now
 
